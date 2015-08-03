@@ -5,3 +5,5 @@
 [2. 2015-08-01抵达Uppsala小记](https://github.com/taoleechem/diary/wiki/2015-08-01-%E6%8A%B5%E8%BE%BEUppsala%E5%B0%8F%E8%AE%B0)
 
 [3. 2015-08-02 找回行李](https://github.com/taoleechem/diary/wiki/2015-08-02-%E6%89%BE%E5%9B%9E%E8%A1%8C%E6%9D%8E)
+
+[4. 2015-08-03 佛缘与自行车](https://github.com/taoleechem/diary/wiki/2015-08-03-%E4%BD%9B%E7%BC%98%E4%B8%8E%E8%87%AA%E8%A1%8C%E8%BD%A6)
