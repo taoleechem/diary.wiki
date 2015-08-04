@@ -7,3 +7,5 @@
 [3. 2015-08-02 找回行李](https://github.com/taoleechem/diary/wiki/2015-08-02-%E6%89%BE%E5%9B%9E%E8%A1%8C%E6%9D%8E)
 
 [4. 2015-08-03 佛缘与自行车](https://github.com/taoleechem/diary/wiki/2015-08-03-%E4%BD%9B%E7%BC%98%E4%B8%8E%E8%87%AA%E8%A1%8C%E8%BD%A6)
+
+[5. 2015-08-04 瑞典语课与活捉蕾丝边](https://github.com/taoleechem/diary/wiki/2015-08-04-%E7%91%9E%E5%85%B8%E8%AF%AD%E8%AF%BE%E4%B8%8E%E6%B4%BB%E6%8D%89%E8%95%BE%E4%B8%9D%E8%BE%B9)
