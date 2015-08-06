@@ -11,3 +11,5 @@
 [5. 2015-08-04 瑞典语课与活捉蕾丝边](https://github.com/taoleechem/diary/wiki/2015-08-04-%E7%91%9E%E5%85%B8%E8%AF%AD%E8%AF%BE%E4%B8%8E%E6%B4%BB%E6%8D%89%E8%95%BE%E4%B8%9D%E8%BE%B9)
 
 [6. 2015-08-05 蹭饭与迷路](https://github.com/taoleechem/diary/wiki/2015-08-05-%E8%B9%AD%E9%A5%AD%E4%B8%8E%E8%BF%B7%E8%B7%AF)
+
+[7. 2015-08-06 平静与接下来的挑战](https://github.com/taoleechem/diary/wiki/2015-08-06-%E5%B9%B3%E9%9D%99%E5%92%8C%E5%8D%B3%E5%B0%86%E5%88%B0%E6%9D%A5%E7%9A%84%E6%8C%91%E6%88%98)
