@@ -15,3 +15,5 @@
 [7. 2015-08-06 平静与即将到来的挑战](https://github.com/taoleechem/diary/wiki/2015-08-06-%E5%B9%B3%E9%9D%99%E5%92%8C%E5%8D%B3%E5%B0%86%E5%88%B0%E6%9D%A5%E7%9A%84%E6%8C%91%E6%88%98)
 
 [8. 2015-08-07 参访古迹](https://github.com/taoleechem/diary/wiki/2015-08-07-%E5%8F%82%E8%AE%BF%E5%8F%A4%E8%BF%B9)
+
+[9. ](https://github.com/taoleechem/diary/wiki/2015-08-08&09-%E5%91%A8%E6%9C%AB%E6%97%A5%E5%B8%B8%E4%B8%8E%E4%BD%9B%E5%85%89%E5%B1%B1)
