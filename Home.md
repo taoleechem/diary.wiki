@@ -16,4 +16,4 @@
 
 [8. 2015-08-07 参访古迹](https://github.com/taoleechem/diary/wiki/2015-08-07-%E5%8F%82%E8%AE%BF%E5%8F%A4%E8%BF%B9)
 
-[9. ](https://github.com/taoleechem/diary/wiki/2015-08-08&09-%E5%91%A8%E6%9C%AB%E6%97%A5%E5%B8%B8%E4%B8%8E%E4%BD%9B%E5%85%89%E5%B1%B1)
+[9. 2015-08-08&09 周末日常与佛光山](https://github.com/taoleechem/diary/wiki/2015-08-08&09-%E5%91%A8%E6%9C%AB%E6%97%A5%E5%B8%B8%E4%B8%8E%E4%BD%9B%E5%85%89%E5%B1%B1)
