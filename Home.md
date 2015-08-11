@@ -20,4 +20,4 @@
 
 [10. 2015-08-10 向雨儿报告！](https://github.com/taoleechem/diary/wiki/2015-08-10-%E5%90%91%E9%9B%A8%E5%84%BF%E6%8A%A5%E5%91%8A%EF%BC%81)
 
-[2015-08-11 周二日常与发现](https://github.com/taoleechem/diary/wiki/2015-08-11-%E5%91%A8%E4%BA%8C%E6%97%A5%E5%B8%B8%E4%B8%8E%E5%8F%91%E7%8E%B0)
+[11. 2015-08-11 周二日常与发现](https://github.com/taoleechem/diary/wiki/2015-08-11-%E5%91%A8%E4%BA%8C%E6%97%A5%E5%B8%B8%E4%B8%8E%E5%8F%91%E7%8E%B0)
