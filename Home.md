@@ -23,3 +23,5 @@
 [11. 2015-08-11 周二日常与发现](https://github.com/taoleechem/diary/wiki/2015-08-11-%E5%91%A8%E4%BA%8C%E6%97%A5%E5%B8%B8%E4%B8%8E%E5%8F%91%E7%8E%B0)
 
 [12. 2015-08-12 周三日常](https://github.com/taoleechem/diary/wiki/2015-08-12-%E5%91%A8%E4%B8%89%E6%97%A5%E5%B8%B8)
+
+[13. 2015-08-13 初访实验室](https://github.com/taoleechem/diary/wiki/2015-08-13-%E5%88%9D%E8%AE%BF%E5%AE%9E%E9%AA%8C%E5%AE%A4)
