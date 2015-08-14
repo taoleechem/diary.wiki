@@ -25,3 +25,5 @@
 [12. 2015-08-12 周三日常](https://github.com/taoleechem/diary/wiki/2015-08-12-%E5%91%A8%E4%B8%89%E6%97%A5%E5%B8%B8)
 
 [13. 2015-08-13 初访实验室](https://github.com/taoleechem/diary/wiki/2015-08-13-%E5%88%9D%E8%AE%BF%E5%AE%9E%E9%AA%8C%E5%AE%A4)
+
+[14. 2015-08-14 奇怪的瑞典语考试](https://github.com/taoleechem/diary/wiki/2015-08-14-%E5%A5%87%E6%80%AA%E7%9A%84%E7%91%9E%E5%85%B8%E8%AF%AD%E8%80%83%E8%AF%95)
