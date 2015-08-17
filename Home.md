@@ -29,3 +29,5 @@
 [14. 2015-08-14 奇怪的瑞典语考试](https://github.com/taoleechem/diary/wiki/2015-08-14-%E5%A5%87%E6%80%AA%E7%9A%84%E7%91%9E%E5%85%B8%E8%AF%AD%E8%80%83%E8%AF%95)
 
 [15. 2015-08-15&16 周末日常](https://github.com/taoleechem/diary/wiki/2015-08-15&16-%E5%91%A8%E6%9C%AB%E6%97%A5%E5%B8%B8)
+
+[16. 2015-08-17 新的一周与访办公室不遇](https://github.com/taoleechem/diary/wiki/2015-08-17-%E6%96%B0%E7%9A%84%E4%B8%80%E5%91%A8%E4%B8%8E%E8%AE%BF%E5%8A%9E%E5%85%AC%E5%AE%A4%E4%B8%8D%E9%81%87)
