@@ -31,3 +31,5 @@
 [15. 2015-08-15&16 周末日常](https://github.com/taoleechem/diary/wiki/2015-08-15&16-%E5%91%A8%E6%9C%AB%E6%97%A5%E5%B8%B8)
 
 [16. 2015-08-17 新的一周与访办公室不遇](https://github.com/taoleechem/diary/wiki/2015-08-17-%E6%96%B0%E7%9A%84%E4%B8%80%E5%91%A8%E4%B8%8E%E8%AE%BF%E5%8A%9E%E5%85%AC%E5%AE%A4%E4%B8%8D%E9%81%87)
+
+[17. 2015-08-19 维护国家领土完整人人有责（我这标题太中二了）](https://github.com/taoleechem/diary/wiki/2015-08-18-%E7%BB%B4%E6%8A%A4%E5%9B%BD%E5%AE%B6%E9%A2%86%E5%9C%9F%E5%AE%8C%E6%95%B4%E4%BA%BA%E4%BA%BA%E6%9C%89%E8%B4%A3%EF%BC%88%E8%BF%99%E6%A0%87%E9%A2%98%E5%A4%AA%E4%B8%AD%E4%BA%8C%E4%BA%86%EF%BC%89)
