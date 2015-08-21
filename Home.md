@@ -37,3 +37,5 @@
 [18. 2015-08-19 门禁卡终于到手(祝七夕快乐)](https://github.com/taoleechem/diary/wiki/2015-08-19-%E9%97%A8%E7%A6%81%E5%8D%A1%E7%BB%88%E4%BA%8E%E5%88%B0%E6%89%8B(%E7%A5%9D%E4%B8%83%E5%A4%95%E5%BF%AB%E4%B9%90))
 
 [19. 2015-08-20 第一个七夕](https://github.com/taoleechem/diary/wiki/2015-08-20-%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%B8%83%E5%A4%95)
+
+[2015-08-21 正装与兰蔻唇膏](https://github.com/taoleechem/diary/wiki/2015-08-22-%E6%AD%A3%E8%A3%85%E4%B8%8E%E5%85%B0%E8%94%BB%E5%94%87%E8%86%8F)
