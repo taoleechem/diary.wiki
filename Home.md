@@ -40,4 +40,4 @@
 
 [20. 2015-08-21 正装与兰蔻唇膏](https://github.com/taoleechem/diary/wiki/2015-08-22-%E6%AD%A3%E8%A3%85%E4%B8%8E%E5%85%B0%E8%94%BB%E5%94%87%E8%86%8F)
 
-[21. 2015-08-22 周末日常](https://github.com/taoleechem/diary/wiki/2015-08-22-%E5%91%A8%E6%9C%AB%E6%97%A5%E5%B8%B8)
+[21. 2015-08-22&23 周末日常](https://github.com/taoleechem/diary/wiki/2015-08-22-%E5%91%A8%E6%9C%AB%E6%97%A5%E5%B8%B8)
