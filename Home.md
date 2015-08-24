@@ -42,4 +42,4 @@
 
 [21. 2015-08-22&23 周末日常](https://github.com/taoleechem/diary/wiki/2015-08-22-%E5%91%A8%E6%9C%AB%E6%97%A5%E5%B8%B8)
 
-[2015-08-24 翘课与未能陪伴](https://github.com/taoleechem/diary/wiki/2015-08-24-%E7%BF%98%E8%AF%BE%E4%B8%8E%E6%9C%AA%E8%83%BD%E9%99%AA%E4%BC%B4)
+[22. 2015-08-24 翘课与未能陪伴](https://github.com/taoleechem/diary/wiki/2015-08-24-%E7%BF%98%E8%AF%BE%E4%B8%8E%E6%9C%AA%E8%83%BD%E9%99%AA%E4%BC%B4)
