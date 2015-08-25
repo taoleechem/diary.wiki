@@ -38,8 +38,12 @@
 
 [19. 2015-08-20 第一个七夕](https://github.com/taoleechem/diary/wiki/2015-08-20-%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%B8%83%E5%A4%95)
 
+
+
 [20. 2015-08-21 正装与兰蔻唇膏](https://github.com/taoleechem/diary/wiki/2015-08-22-%E6%AD%A3%E8%A3%85%E4%B8%8E%E5%85%B0%E8%94%BB%E5%94%87%E8%86%8F)
 
 [21. 2015-08-22&23 周末日常](https://github.com/taoleechem/diary/wiki/2015-08-22-%E5%91%A8%E6%9C%AB%E6%97%A5%E5%B8%B8)
 
 [22. 2015-08-24 翘课与未能陪伴](https://github.com/taoleechem/diary/wiki/2015-08-24-%E7%BF%98%E8%AF%BE%E4%B8%8E%E6%9C%AA%E8%83%BD%E9%99%AA%E4%BC%B4)
+
+[23. 2015-08-25 模拟考和大作业](https://github.com/taoleechem/diary/wiki/2015-08-25-%E6%A8%A1%E6%8B%9F%E8%80%83%E5%92%8C%E5%A4%A7%E4%BD%9C%E4%B8%9A)
