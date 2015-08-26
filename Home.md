@@ -47,3 +47,5 @@
 [22. 2015-08-24 翘课与未能陪伴](https://github.com/taoleechem/diary/wiki/2015-08-24-%E7%BF%98%E8%AF%BE%E4%B8%8E%E6%9C%AA%E8%83%BD%E9%99%AA%E4%BC%B4)
 
 [23. 2015-08-25 模拟考和大作业](https://github.com/taoleechem/diary/wiki/2015-08-25-%E6%A8%A1%E6%8B%9F%E8%80%83%E5%92%8C%E5%A4%A7%E4%BD%9C%E4%B8%9A)
+
+[24. 2015-08-26 迎新活动](https://github.com/taoleechem/diary/wiki/2015-08-26-%E8%BF%8E%E6%96%B0%E6%B4%BB%E5%8A%A8)
