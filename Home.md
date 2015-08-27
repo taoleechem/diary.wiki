@@ -49,3 +49,5 @@
 [23. 2015-08-25 模拟考和大作业](https://github.com/taoleechem/diary/wiki/2015-08-25-%E6%A8%A1%E6%8B%9F%E8%80%83%E5%92%8C%E5%A4%A7%E4%BD%9C%E4%B8%9A)
 
 [24. 2015-08-26 迎新活动](https://github.com/taoleechem/diary/wiki/2015-08-26-%E8%BF%8E%E6%96%B0%E6%B4%BB%E5%8A%A8)
+
+[25. 2015-08-27 考前弃疗综合征](https://github.com/taoleechem/diary/wiki/2015-08-27-%E8%80%83%E5%89%8D%E5%BC%83%E7%96%97%E7%BB%BC%E5%90%88%E5%BE%81)
