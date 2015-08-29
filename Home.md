@@ -54,4 +54,4 @@
 
 [26. 2015-08-28 考完试与即将开学](https://github.com/taoleechem/diary/wiki/2015-08-28-%E8%80%83%E5%AE%8C%E8%AF%95%E4%B8%8E%E5%8D%B3%E5%B0%86%E5%BC%80%E5%AD%A6)
 
-[2015-08-29&30 周末日常](https://github.com/taoleechem/diary/wiki/2015-08-29-%E5%91%A8%E6%9C%AB%E6%97%A5%E5%B8%B8)
+[27. 2015-08-29&30 周末日常](https://github.com/taoleechem/diary/wiki/2015-08-29-%E5%91%A8%E6%9C%AB%E6%97%A5%E5%B8%B8)
