@@ -4,3 +4,4 @@
 
 [1. 2015-09-01 九月授衣](https://github.com/taoleechem/diary/wiki/2015-09-01-%E4%B9%9D%E6%9C%88%E6%8E%88%E8%A1%A3)
 
+![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
