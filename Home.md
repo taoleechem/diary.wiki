@@ -6,4 +6,6 @@
 
 [2. 2015-09-02 秋雨梧桐叶落时](https://github.com/taoleechem/diary/wiki/2015-09-03-%E7%A7%8B%E9%9B%A8%E6%A2%A7%E6%A1%90%E5%8F%B6%E8%90%BD%E6%97%B6)
 
+[3. 2015-09-03 康师傅方便面](https://github.com/taoleechem/diary/wiki/2015-09-03-%E5%BA%B7%E5%B8%88%E5%82%85%E6%96%B9%E4%BE%BF%E9%9D%A2)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
