@@ -8,4 +8,6 @@
 
 [3. 2015-09-03 康师傅方便面](https://github.com/taoleechem/diary/wiki/2015-09-03-%E5%BA%B7%E5%B8%88%E5%82%85%E6%96%B9%E4%BE%BF%E9%9D%A2)
 
+[4. 2015-09-04](https://github.com/taoleechem/diary/wiki/2015-09-04-%E6%98%8E%E4%BF%A1%E7%89%87%E4%B8%8E%E5%BD%A9%E8%99%B9)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
