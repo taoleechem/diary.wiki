@@ -10,4 +10,6 @@
 
 [4. 2015-09-04 明信片与彩虹](https://github.com/taoleechem/diary/wiki/2015-09-04-%E6%98%8E%E4%BF%A1%E7%89%87%E4%B8%8E%E5%BD%A9%E8%99%B9)
 
+[5. 2015-09-05&06 周末 路由器罢工](https://github.com/taoleechem/diary/wiki/2015-09-05&06-%E5%91%A8%E6%9C%AB)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
