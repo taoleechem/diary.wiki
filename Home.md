@@ -12,4 +12,6 @@
 
 [5. 2015-09-05&06 周末 路由器罢工](https://github.com/taoleechem/diary/wiki/2015-09-05&06-%E5%91%A8%E6%9C%AB)
 
+[6. 2015-09-07 GRE考试和菊花](https://github.com/taoleechem/diary/wiki/2015-09-07-GRE%E8%80%83%E8%AF%95%E5%92%8C%E8%8F%8A%E8%8A%B1)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
