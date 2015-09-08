@@ -14,4 +14,6 @@
 
 [6. 2015-09-07 GRE考试和菊花](https://github.com/taoleechem/diary/wiki/2015-09-07-GRE%E8%80%83%E8%AF%95%E5%92%8C%E8%8F%8A%E8%8A%B1)
 
+[7. 2015-09-08 借书卡与煎饼大业](https://github.com/taoleechem/diary/wiki/2015-09-08-%E5%80%9F%E4%B9%A6%E5%8D%A1%E5%92%8C%E7%85%8E%E9%A5%BC%E5%A4%A7%E4%B8%9A)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
