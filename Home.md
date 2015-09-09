@@ -16,4 +16,6 @@
 
 [7. 2015-09-08 借书卡与煎饼大业](https://github.com/taoleechem/diary/wiki/2015-09-08-%E5%80%9F%E4%B9%A6%E5%8D%A1%E5%92%8C%E7%85%8E%E9%A5%BC%E5%A4%A7%E4%B8%9A)
 
+[8. 2015-09-09 痘痘](https://github.com/taoleechem/diary/wiki/2015-09-09-%E7%97%98%E7%97%98)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
