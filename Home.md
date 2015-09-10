@@ -18,4 +18,6 @@
 
 [8. 2015-09-09 痘痘](https://github.com/taoleechem/diary/wiki/2015-09-09-%E7%97%98%E7%97%98)
 
+[9. 2015-09-10 失手](https://github.com/taoleechem/diary/wiki/2015-09-10-%E5%A4%B1%E6%89%8B)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
