@@ -22,6 +22,6 @@
 
 [10. 2015-09-12 鬼混](https://github.com/taoleechem/diary/wiki/2015-09-12-%E9%AC%BC%E6%B7%B7)
 
-[11. 2015-09-12&13 周末玩耍](https://github.com/taoleechem/diary/wiki/2015-09-12&13-%E5%91%A8%E6%9C%AB%E7%8E%A9%E8%80%8D)
+[11. 2015-09-12&13 周末玩耍](https://github.com/taoleechem/diary/wiki/2015-09-12&13%E5%91%A8%E6%9C%AB%E7%8E%A9%E8%80%8D)
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
