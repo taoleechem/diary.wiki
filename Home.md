@@ -24,4 +24,6 @@
 
 [11. 2015-09-12&13 周末玩耍](https://github.com/taoleechem/diary/wiki/2015-09-12&13%E5%91%A8%E6%9C%AB%E7%8E%A9%E8%80%8D)
 
+[12. 2015-09-14 迟来的周一](https://github.com/taoleechem/diary/wiki/2015-09-14-%E8%BF%9F%E6%9D%A5%E7%9A%84%E5%91%A8%E4%B8%80)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
