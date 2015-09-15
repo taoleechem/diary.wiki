@@ -26,4 +26,6 @@
 
 [12. 2015-09-14 迟来的周一](https://github.com/taoleechem/diary/wiki/2015-09-14-%E8%BF%9F%E6%9D%A5%E7%9A%84%E5%91%A8%E4%B8%80)
 
+[13. 2015-09-15 下雨和口语课](https://github.com/taoleechem/diary/wiki/2015-09-15-%E4%B8%8B%E9%9B%A8%E5%92%8C%E5%8F%A3%E8%AF%AD%E8%AF%BE)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
