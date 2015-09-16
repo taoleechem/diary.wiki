@@ -28,4 +28,6 @@
 
 [13. 2015-09-15 下雨和口语课](https://github.com/taoleechem/diary/wiki/2015-09-15-%E4%B8%8B%E9%9B%A8%E5%92%8C%E5%8F%A3%E8%AF%AD%E8%AF%BE)
 
+[14. 2015-09-16 正装](https://github.com/taoleechem/diary/wiki/2015-09-18-%E6%AD%A3%E8%A3%85)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
