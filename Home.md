@@ -32,4 +32,6 @@
 
 [15. 2015-09-17 正装购买结束](https://github.com/taoleechem/diary/wiki/2015-09-17-%E6%AD%A3%E8%A3%85%E8%B4%AD%E4%B9%B0%E7%BB%93%E6%9D%9F)
 
+[16. 2015-09-18 正餐](https://github.com/taoleechem/diary/wiki/2015-09-18-%E6%AD%A3%E9%A4%90)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
