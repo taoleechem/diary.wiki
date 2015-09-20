@@ -34,6 +34,6 @@
 
 [16. 2015-09-18 正餐](https://github.com/taoleechem/diary/wiki/2015-09-18-%E6%AD%A3%E9%A4%90)
 
-[17. 2015-09-19 周末考试](https://github.com/taoleechem/diary/wiki/2015-09-19-%E5%91%A8%E6%9C%AB%E8%80%83%E8%AF%95)
+[17. 2015-09-19&20 周末考试](https://github.com/taoleechem/diary/wiki/2015-09-19-%E5%91%A8%E6%9C%AB%E8%80%83%E8%AF%95)
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
