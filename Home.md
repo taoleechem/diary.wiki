@@ -40,3 +40,5 @@
 
 [19. 2015-09-22 秋分](https://github.com/taoleechem/diary/wiki/2015-09-22-%E7%A7%8B%E5%88%86)
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
+
+[20. 2015-09-23 科研进展](https://github.com/taoleechem/diary/wiki/2015-09-24-%E7%A7%91%E7%A0%94%E8%BF%9B%E5%B1%95)
