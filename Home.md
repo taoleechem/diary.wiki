@@ -44,4 +44,6 @@
 
 [21. 2015-09-24 非主动淋雨](https://github.com/taoleechem/diary/wiki/2015-09-24-%E9%9D%9E%E4%B8%BB%E5%8A%A8%E6%B7%8B%E9%9B%A8)
 
+[22. 2015-09-25 周五](https://github.com/taoleechem/diary/wiki/2015-09-25-%E5%91%A8%E4%BA%94)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
