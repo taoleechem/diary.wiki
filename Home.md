@@ -48,4 +48,6 @@
 
 [23. 2015-09-26&27 托福与中秋](https://github.com/taoleechem/diary/wiki/2015-09-26&27-%E6%89%98%E7%A6%8F%E4%B8%8E%E4%B8%AD%E7%A7%8B)
 
+[24. 2015-09-28 周一休整](https://github.com/taoleechem/diary/wiki/2015-09-28-%E5%91%A8%E4%B8%80%E4%BC%91%E6%95%B4)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
