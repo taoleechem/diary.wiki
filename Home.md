@@ -50,4 +50,5 @@
 
 [24. 2015-09-28 周一休整](https://github.com/taoleechem/diary/wiki/2015-09-28-%E5%91%A8%E4%B8%80%E4%BC%91%E6%95%B4)
 
+[25. 2015-09-29 家务](https://github.com/taoleechem/diary/wiki/2015-09-29-%E5%AE%B6%E5%8A%A1)
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
