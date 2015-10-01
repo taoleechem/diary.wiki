@@ -2,6 +2,8 @@
 
 [部一·八月其获](https://github.com/taoleechem/diary/wiki/8%E6%9C%88%E9%93%BE%E6%8E%A5) 
 
+[1. 2015-10-01 国庆](https://github.com/taoleechem/diary/wiki/2015-10-01-%E5%9B%BD%E5%BA%86)
+
 [1. 2015-09-01 九月授衣](https://github.com/taoleechem/diary/wiki/2015-09-01-%E4%B9%9D%E6%9C%88%E6%8E%88%E8%A1%A3)
 
 [2. 2015-09-02 秋雨梧桐叶落时](https://github.com/taoleechem/diary/wiki/2015-09-03-%E7%A7%8B%E9%9B%A8%E6%A2%A7%E6%A1%90%E5%8F%B6%E8%90%BD%E6%97%B6)
