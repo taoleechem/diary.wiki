@@ -6,6 +6,6 @@
 
 [1. 2015-10-01 国庆](https://github.com/taoleechem/diary/wiki/2015-10-01-%E5%9B%BD%E5%BA%86)
 
-
+[2. 2015-10-02 周五日常](https://github.com/taoleechem/diary/wiki/2015-10-02-%E5%91%A8%E4%BA%94%E6%97%A5%E5%B8%B8)
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
