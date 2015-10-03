@@ -8,6 +8,6 @@
 
 [2. 2015-10-02 周五日常](https://github.com/taoleechem/diary/wiki/2015-10-02-%E5%91%A8%E4%BA%94%E6%97%A5%E5%B8%B8)
 
-[3。 2015-10-03 军舰参观](https://github.com/taoleechem/diary/wiki/2015-10-03-%E5%86%9B%E8%88%B0%E5%8F%82%E8%A7%82)
+[3. 2015-10-03 军舰参观](https://github.com/taoleechem/diary/wiki/2015-10-03-%E5%86%9B%E8%88%B0%E5%8F%82%E8%A7%82)
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
