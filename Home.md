@@ -10,4 +10,6 @@
 
 [3. 2015-10-03&04 周末军舰参观](https://github.com/taoleechem/diary/wiki/2015-10-03&04-%E5%91%A8%E6%9C%AB%E5%86%9B%E8%88%B0%E5%8F%82%E8%A7%82)
 
+[4. 2015-10-05 炸药奖](https://github.com/taoleechem/diary/wiki/2015-10-05-%E7%82%B8%E8%8D%AF%E5%A5%96)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
