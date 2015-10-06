@@ -12,4 +12,6 @@
 
 [4. 2015-10-05 炸药奖](https://github.com/taoleechem/diary/wiki/2015-10-05-%E7%82%B8%E8%8D%AF%E5%A5%96)
 
+[5. 2015-10-06 漫长的实验课](https://github.com/taoleechem/diary/wiki/2015-10-06-%E6%BC%AB%E9%95%BF%E7%9A%84%E5%AE%9E%E9%AA%8C%E8%AF%BE)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
