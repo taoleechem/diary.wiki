@@ -14,4 +14,6 @@
 
 [5. 2015-10-06 漫长的实验课](https://github.com/taoleechem/diary/wiki/2015-10-06-%E6%BC%AB%E9%95%BF%E7%9A%84%E5%AE%9E%E9%AA%8C%E8%AF%BE)
 
+[6. 2015-10-07 理发](https://github.com/taoleechem/diary/wiki/2015-10-07-%E7%90%86%E5%8F%91)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
