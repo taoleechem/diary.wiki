@@ -16,4 +16,6 @@
 
 [6. 2015-10-07 理发](https://github.com/taoleechem/diary/wiki/2015-10-07-%E7%90%86%E5%8F%91)
 
+[7. 2015-10-08 晚上鬼混](https://github.com/taoleechem/diary/wiki/2015-10-08-%E6%99%9A%E4%B8%8A%E9%AC%BC%E6%B7%B7)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
