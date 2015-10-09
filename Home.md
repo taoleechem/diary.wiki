@@ -18,4 +18,6 @@
 
 [7. 2015-10-08 晚上鬼混](https://github.com/taoleechem/diary/wiki/2015-10-08-%E6%99%9A%E4%B8%8A%E9%AC%BC%E6%B7%B7)
 
+[8. 2015-10-09 快递](https://github.com/taoleechem/diary/wiki/2015-10-09-%E5%BF%AB%E9%80%92)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
