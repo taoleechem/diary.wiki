@@ -20,4 +20,6 @@
 
 [8. 2015-10-09 快递](https://github.com/taoleechem/diary/wiki/2015-10-09-%E5%BF%AB%E9%80%92)
 
+[9. 2015-10-10&11 周末死宅](https://github.com/taoleechem/diary/wiki/2015-10-10&11-%E5%91%A8%E6%9C%AB%E6%AD%BB%E5%AE%85)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
