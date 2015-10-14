@@ -24,4 +24,6 @@
 
 [10. 2015-10-12 开始网申](https://github.com/taoleechem/diary/wiki/2015-10-12-%E5%BC%80%E5%A7%8B%E7%BD%91%E7%94%B3)
 
+[11. 2015-10-13 忽觉惊梦起](https://github.com/taoleechem/diary/wiki/2015-10-13-%E5%BF%BD%E8%A7%89%E6%83%8A%E6%A2%A6%E8%B5%B7)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
