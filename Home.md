@@ -26,4 +26,6 @@
 
 [11. 2015-10-13 忽觉惊梦起](https://github.com/taoleechem/diary/wiki/2015-10-13-%E5%BF%BD%E8%A7%89%E6%83%8A%E6%A2%A6%E8%B5%B7)
 
+[12. 2015-14&15 ppt攻略](https://github.com/taoleechem/diary/wiki/2015-10-14&15-ppt%E6%94%BB%E7%95%A5)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
