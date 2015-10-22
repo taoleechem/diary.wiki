@@ -36,4 +36,6 @@
 
 [16. 2015-10-20 写作业与捐款](https://github.com/taoleechem/diary/wiki/2015-10-20-%E5%86%99%E4%BD%9C%E4%B8%9A%E4%B8%8E%E6%8D%90%E6%AC%BE)
 
+[17. 2015-10-21&22 考试](https://github.com/taoleechem/diary/wiki/2015-10-21&22-%E8%80%83%E8%AF%95)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
