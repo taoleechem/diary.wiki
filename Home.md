@@ -40,4 +40,6 @@
 
 [18. 2015-10-23 宅](https://github.com/taoleechem/diary/wiki/2015-10-23-%E5%AE%85)
 
+[19. 2015-10-24&25 周末闲适](https://github.com/taoleechem/diary/wiki/2015-10-24-%E5%91%A8%E6%9C%AB%E9%97%B2%E9%80%82)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
