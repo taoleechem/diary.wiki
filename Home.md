@@ -42,4 +42,6 @@
 
 [19. 2015-10-24&25 周末闲适](https://github.com/taoleechem/diary/wiki/2015-10-24-%E5%91%A8%E6%9C%AB%E9%97%B2%E9%80%82)
 
+[20. 2015-10-26 下半学期开始](https://github.com/taoleechem/diary/wiki/2015-10-26-%E4%B8%8B%E5%8D%8A%E5%AD%A6%E6%9C%9F%E5%BC%80%E5%A7%8B)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
