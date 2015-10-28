@@ -46,4 +46,6 @@
 
 [21. 2015-10-27 红烧肉](https://github.com/taoleechem/diary/wiki/2015-10-27-%E7%BA%A2%E7%83%A7%E8%82%89)
 
+[22. 2015-10-28 出行前](https://github.com/taoleechem/diary/wiki/2015-10-28-%E5%87%BA%E8%A1%8C%E5%89%8D)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
