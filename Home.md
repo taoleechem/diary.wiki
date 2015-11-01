@@ -48,6 +48,6 @@
 
 [22. 2015-10-28 出行前](https://github.com/taoleechem/diary/wiki/2015-10-28-%E5%87%BA%E8%A1%8C%E5%89%8D)
 
-[23. 2015-10-29&30&31 游斯京](https://github.com/taoleechem/diary/wiki/2015-10-29&30&31-%E6%B8%B8%E6%96%AF%E4%BA%AC)
+[23. 2015-10-29&30&31 游斯京 11-01 休息](https://github.com/taoleechem/diary/wiki/2015-10-29&30&31-%E6%B8%B8%E6%96%AF%E4%BA%AC)
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
