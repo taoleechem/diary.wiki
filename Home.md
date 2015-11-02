@@ -4,6 +4,8 @@
 
 [部二•九月授衣](https://github.com/taoleechem/diary/wiki/%E9%83%A8%E4%BA%8C%E2%80%A2%E4%B9%9D%E6%9C%88%E6%8E%88%E8%A1%A3)
 
+[部三·十月诸事](https://github.com/taoleechem/diary/wiki/10%E6%9C%88%E8%AF%B8%E4%BA%8B)
+
 [1. 2015-11-02 新的一月新的一天](https://github.com/taoleechem/diary/wiki/2015-11-02-%E6%96%B0%E7%9A%84%E4%B8%80%E6%9C%88%E6%96%B0%E7%9A%84%E4%B8%80%E5%A4%A9)
 
 
