@@ -10,4 +10,6 @@
 
 [2. 2015-11-03 停网](https://github.com/taoleechem/diary/wiki/2015-11-03-%E5%81%9C%E7%BD%91)
 
+[3. 2015-11-04 Emory申请搞定](https://github.com/taoleechem/diary/wiki/2015-11-04-Emory%E7%94%B3%E8%AF%B7%E6%90%9E%E5%AE%9A)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
