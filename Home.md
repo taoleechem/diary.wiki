@@ -14,4 +14,6 @@
 
 [4. 2015-11-05 一天的实验课](https://github.com/taoleechem/diary/wiki/2015-11-05-%E4%B8%80%E5%A4%A9%E7%9A%84%E5%AE%9E%E9%AA%8C%E8%AF%BE)
 
+[5. 2015-11-06 周五！](https://github.com/taoleechem/diary/wiki/2015-11-07-%E5%91%A8%E4%BA%94%EF%BC%81)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
