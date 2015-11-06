@@ -12,4 +12,6 @@
 
 [3. 2015-11-04 Emory申请搞定](https://github.com/taoleechem/diary/wiki/2015-11-04-Emory%E7%94%B3%E8%AF%B7%E6%90%9E%E5%AE%9A)
 
+[4. 2015-11-05 一天的实验课](https://github.com/taoleechem/diary/wiki/2015-11-05-%E4%B8%80%E5%A4%A9%E7%9A%84%E5%AE%9E%E9%AA%8C%E8%AF%BE)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
