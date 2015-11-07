@@ -16,4 +16,6 @@
 
 [5. 2015-11-06 周五！](https://github.com/taoleechem/diary/wiki/2015-11-07-%E5%91%A8%E4%BA%94%EF%BC%81)
 
+[6. 2015-11-07&08 周末听雨](https://github.com/taoleechem/diary/wiki/2015-11-07&08-%E5%91%A8%E6%9C%AB%E5%90%AC%E9%9B%A8)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
