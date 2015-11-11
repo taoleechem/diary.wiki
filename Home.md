@@ -20,4 +20,6 @@
 
 [7. 2015-11-09 周一琐事](https://github.com/taoleechem/diary/wiki/2015-11-9-%E5%91%A8%E4%B8%80%E7%90%90%E4%BA%8B)
 
+[8. 2015-11-10 也过双十一](https://github.com/taoleechem/diary/wiki/2015-11-10-%E4%B9%9F%E8%BF%87%E5%8F%8C%E5%8D%81%E4%B8%80)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
