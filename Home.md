@@ -22,4 +22,6 @@
 
 [8. 2015-11-10 也过双十一](https://github.com/taoleechem/diary/wiki/2015-11-10-%E4%B9%9F%E8%BF%87%E5%8F%8C%E5%8D%81%E4%B8%80)
 
+[9. 2015-11-11 又见CCTV](https://github.com/taoleechem/diary/wiki/2015-11-11-%E5%8F%88%E8%A7%81CCTV)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
