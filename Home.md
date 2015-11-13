@@ -26,4 +26,6 @@
 
 [10. 2015-11-12 试卷与成绩单](https://github.com/taoleechem/diary/wiki/2015-11-12-%E8%AF%95%E5%8D%B7%E4%B8%8E%E6%88%90%E7%BB%A9%E5%8D%95)
 
+[11. 2015-11-13 周五下雨](https://github.com/taoleechem/diary/wiki/2015-11-13-%E5%91%A8%E4%BA%94%E4%B8%8B%E9%9B%A8)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
