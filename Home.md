@@ -28,4 +28,6 @@
 
 [11. 2015-11-13 周五下雨](https://github.com/taoleechem/diary/wiki/2015-11-13-%E5%91%A8%E4%BA%94%E4%B8%8B%E9%9B%A8)
 
+[12. 2015-11-14 周末休息](https://github.com/taoleechem/diary/wiki/2015-11-14-%E5%91%A8%E6%9C%AB%E4%BC%91%E6%81%AF)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
