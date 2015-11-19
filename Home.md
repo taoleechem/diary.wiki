@@ -31,4 +31,6 @@
 [12. 2015-11-14&15 周末休息](https://github.com/taoleechem/diary/wiki/2015-11-14-%E5%91%A8%E6%9C%AB%E4%BC%91%E6%81%AF)
 
 [13. 2015-11-16&17 天气转晴](https://github.com/taoleechem/diary/wiki/2015-11-16&17-%E5%A4%A9%E6%B0%94%E8%BD%AC%E6%99%B4)
+
+[14. 2015-11-18&19 网申基本搞定](https://github.com/taoleechem/diary/wiki/2015-11-18&19-%E7%BD%91%E7%94%B3%E5%9F%BA%E6%9C%AC%E6%90%9E%E5%AE%9A)
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
