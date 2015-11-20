@@ -33,4 +33,7 @@
 [13. 2015-11-16&17 天气转晴](https://github.com/taoleechem/diary/wiki/2015-11-16&17-%E5%A4%A9%E6%B0%94%E8%BD%AC%E6%99%B4)
 
 [14. 2015-11-18&19 网申基本搞定](https://github.com/taoleechem/diary/wiki/2015-11-18&19-%E7%BD%91%E7%94%B3%E5%9F%BA%E6%9C%AC%E6%90%9E%E5%AE%9A)
+
+[15. 2015-11-20 零下的麻辣小龙虾](https://github.com/taoleechem/diary/wiki/2015-11-20-%E9%9B%B6%E4%B8%8B%E7%9A%84%E9%BA%BB%E8%BE%A3%E5%B0%8F%E9%BE%99%E8%99%BE)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
