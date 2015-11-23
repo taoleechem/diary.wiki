@@ -38,4 +38,6 @@
 
 [16. 2015-11-21&22 周末-寒冷](https://github.com/taoleechem/diary/wiki/2015-11-21&22-%E5%91%A8%E6%9C%AB-%E5%AF%92%E5%86%B7)
 
+[17. 2015-11-23 周一猜猜我干嘛](https://github.com/taoleechem/diary/wiki/2015-11-23-%E5%91%A8%E4%B8%80%E7%8C%9C%E7%8C%9C%E6%88%91%E5%B9%B2%E5%98%9B)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
