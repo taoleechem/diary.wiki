@@ -42,4 +42,6 @@
 
 [18. 2015-11-24&25 申请完全提交](https://github.com/taoleechem/diary/wiki/2015-11-24&25-%E7%94%B3%E8%AF%B7%E5%AE%8C%E5%85%A8%E6%8F%90%E4%BA%A4)
 
+[19 .2015-11-26 感恩节](https://github.com/taoleechem/diary/wiki/2015-11-26-%E6%84%9F%E6%81%A9%E8%8A%82)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
