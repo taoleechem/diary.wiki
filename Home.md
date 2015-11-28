@@ -46,4 +46,6 @@
 
 [20. 2015-11-27 黑五和推荐信](https://github.com/taoleechem/diary/wiki/2015-11-27-%E9%BB%91%E4%BA%94%E5%92%8C%E6%8E%A8%E8%8D%90%E4%BF%A1)
 
+[21. 2015-11-28&29 雨纷纷](https://github.com/taoleechem/diary/wiki/2015-11-28&29-%E9%9B%A8%E7%BA%B7%E7%BA%B7)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
