@@ -8,6 +8,8 @@
 
 [部四·十一月的夜生活](https://github.com/taoleechem/diary/wiki/%E5%8D%81%E4%B8%80%E6%9C%88%E7%9A%84%E5%A4%9C%E7%94%9F%E6%B4%BB)
 
+[1. 2015-12-01 12月的第一天](https://github.com/taoleechem/diary/wiki/2015-12-01-12%E6%9C%88%E7%9A%84%E7%AC%AC%E4%B8%80%E5%A4%A9)
+
 
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
