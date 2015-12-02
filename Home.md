@@ -10,6 +10,8 @@
 
 [1. 2015-12-01 12月的第一天](https://github.com/taoleechem/diary/wiki/2015-12-01-12%E6%9C%88%E7%9A%84%E7%AC%AC%E4%B8%80%E5%A4%A9)
 
+[2. 2015-12-02 雪天路滑](https://github.com/taoleechem/diary/wiki/2015-12-02-%E9%9B%AA%E5%A4%A9%E8%B7%AF%E6%BB%91)
+
 
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
