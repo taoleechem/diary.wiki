@@ -12,6 +12,8 @@
 
 [2. 2015-12-02 雪天路滑](https://github.com/taoleechem/diary/wiki/2015-12-02-%E9%9B%AA%E5%A4%A9%E8%B7%AF%E6%BB%91)
 
+[3. 2015-12-03 推荐信基本全部提交](https://github.com/taoleechem/diary/wiki/2015-12-03-%E6%8E%A8%E8%8D%90%E4%BF%A1%E5%87%A0%E4%B9%8E%E5%85%A8%E9%83%A8%E6%8F%90%E4%BA%A4)
+
 
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
