@@ -16,6 +16,6 @@
 
 [4. 2015-12-04 雨下了一整天](https://github.com/taoleechem/diary/wiki/2015-12-04-%E9%9B%A8%E4%B8%8B%E4%BA%86%E4%B8%80%E6%95%B4%E5%A4%A9)
 
-
+[5. 2015-12-05&06 周末休息与佛光山](https://github.com/taoleechem/diary/wiki/%E5%91%A8%E6%9C%AB%E4%BC%91%E6%81%AF%E4%B8%8E%E4%BD%9B%E5%85%89%E5%B1%B1)
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
