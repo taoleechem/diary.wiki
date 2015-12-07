@@ -18,4 +18,6 @@
 
 [5. 2015-12-05&06 周末休息与佛光山](https://github.com/taoleechem/diary/wiki/%E5%91%A8%E6%9C%AB%E4%BC%91%E6%81%AF%E4%B8%8E%E4%BD%9B%E5%85%89%E5%B1%B1)
 
+[6. 2015-12-07 机票搞定](https://github.com/taoleechem/diary/wiki/2015-12-07-%E6%9C%BA%E7%A5%A8%E6%90%9E%E5%AE%9A)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
