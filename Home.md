@@ -20,4 +20,6 @@
 
 [6. 2015-12-07 机票搞定](https://github.com/taoleechem/diary/wiki/2015-12-07-%E6%9C%BA%E7%A5%A8%E6%90%9E%E5%AE%9A)
 
+[7. 2015-12-08&09 Saint Lucy's Day](https://github.com/taoleechem/diary/wiki/2015-12-08&09-Saint-Lucy's-Day)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
