@@ -22,4 +22,6 @@
 
 [7. 2015-12-08&09 Saint Lucy's Day](https://github.com/taoleechem/diary/wiki/2015-12-08&09-Saint-Lucy's-Day)
 
+[8. 2015-12-10&11 最后的课程](https://github.com/taoleechem/diary/wiki/2015-12-10&11-%E6%9C%80%E5%90%8E%E7%9A%84%E8%AF%BE%E7%A8%8B)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
