@@ -26,4 +26,6 @@
 
 [9. 2015-12-12&13 周末·Nobel Lecture](https://github.com/taoleechem/diary/wiki/2015-12-12&13-%E5%91%A8%E6%9C%AB%C2%B7Nobel-Lecture)
 
+[10. 2015-12-15&16 醉酒](https://github.com/taoleechem/diary/wiki/2015-12-14&15-%E9%86%89%E9%85%92)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
