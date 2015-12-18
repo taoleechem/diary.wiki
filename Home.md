@@ -28,4 +28,6 @@
 
 [10. 2015-12-15&16 醉酒](https://github.com/taoleechem/diary/wiki/2015-12-14&15-%E9%86%89%E9%85%92)
 
+[11. 2015-12-16&17&18 圣诞假期前的复习与考试](https://github.com/taoleechem/diary/wiki/2015-12-16&17&18-%E5%9C%A3%E8%AF%9E%E5%81%87%E6%9C%9F%E5%89%8D%E7%9A%84%E5%A4%8D%E4%B9%A0%E5%92%8C%E8%80%83%E8%AF%95)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
