@@ -32,5 +32,7 @@
 
 [12. 2015-12-19&20 圣诞假期第一个周末](https://github.com/taoleechem/diary/wiki/2015-12-20&21-%E5%9C%A3%E8%AF%9E%E5%81%87%E6%9C%9F%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%91%A8%E6%9C%AB)
 
+[13. 2015-12-21 远足观湖与行程确定](https://github.com/taoleechem/diary/wiki/2015-12-21-%E8%BF%9C%E8%B6%B3%E8%A7%82%E6%B9%96%E4%B8%8E%E5%87%BA%E8%A1%8C%E8%AE%A1%E5%88%92)
+
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
