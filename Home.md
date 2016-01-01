@@ -38,5 +38,7 @@
 
 [15. 2015-12-25起的圣诞假期(每日更新)](https://github.com/taoleechem/diary/wiki/2015-12-25%E5%BC%80%E5%A7%8B%E7%9A%84%E5%9C%A3%E8%AF%9E%E5%81%87%E6%9C%9F(%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0))
 
+[16. 2015-12-30&31 年终小结](https://github.com/taoleechem/diary/wiki/2015-12-30&31-%E5%B9%B4%E7%BB%88%E5%B0%8F%E7%BB%93)
+
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
