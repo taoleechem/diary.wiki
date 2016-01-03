@@ -40,5 +40,6 @@
 
 [16. 2015-12-30&31 年终小结](https://github.com/taoleechem/diary/wiki/2015-12-30&31-%E5%B9%B4%E7%BB%88%E5%B0%8F%E7%BB%93)
 
+[17. 2016-01-01->03 元旦的interview通知](https://github.com/taoleechem/diary/wiki/2016-01-01--03-%E5%85%83%E6%97%A6%E7%9A%84interview%E9%80%9A%E7%9F%A5)
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
