@@ -42,4 +42,6 @@
 
 [17. 2016-01-01->03 元旦的interview通知](https://github.com/taoleechem/diary/wiki/2016-01-01--03-%E5%85%83%E6%97%A6%E7%9A%84interview%E9%80%9A%E7%9F%A5)
 
+[18. 2016-01-04 -> 06 考前复习的三天](https://github.com/taoleechem/diary/wiki/2016-01-04--06-%E8%80%83%E5%89%8D%E5%A4%8D%E4%B9%A0%E7%9A%84%E4%B8%89%E5%A4%A9)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
