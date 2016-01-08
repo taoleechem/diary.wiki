@@ -44,4 +44,6 @@
 
 [18. 2016-01-04 -> 06 考前复习的三天](https://github.com/taoleechem/diary/wiki/2016-01-04--06-%E8%80%83%E5%89%8D%E5%A4%8D%E4%B9%A0%E7%9A%84%E4%B8%89%E5%A4%A9)
 
+[20. 2016-01-07 考试与艰难](https://github.com/taoleechem/diary/wiki/2016-01-07-%E8%80%83%E8%AF%95%E5%92%8C%E8%89%B0%E9%9A%BE)
+
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
