@@ -46,6 +46,6 @@
 
 [20. 2016-01-07 考试与艰难](https://github.com/taoleechem/diary/wiki/2016-01-07-%E8%80%83%E8%AF%95%E5%92%8C%E8%89%B0%E9%9A%BE)
 
-[21. 2016-01-08 -> 10 Abisko之旅](https://github.com/taoleechem/diary/wiki/2016-01-08-%E7%BB%88%E4%BA%8E%E5%87%BA%E5%8F%91)
+[21. 2016-01-08 -> 10 Abisko之旅](https://github.com/taoleechem/diary/wiki/2016-01-08-10-Abisko%E4%B9%8B%E6%97%85)
 
 ![高山](https://raw.githubusercontent.com/taoleechem/diary/master/image/home/776289280328437749.jpg)
